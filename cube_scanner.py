@@ -124,7 +124,8 @@ class CubeScanner:
     print(f'{ok}, {len(self.assembler.oriented)}: {err}')
 
     for solved in self.assembler.oriented:
-      print('\nTHIS IS A CUBED SOLVED: \n', [[COLOR_IDX_TO_NAME[col] for col in face] for face in solved])
+      print('\nTHIS IS A CUBED SOLVED: \n', [[COLOR_IDX_TO_NAME[col] for col in face] for face in solved], '\n',
+            "".join(str(col) + " " for face in solved for col in face))
 
   def _calibrate_color(self, color_idx: int, frame: np.ndarray):
     self.palette.set_color(color_idx, read_face_colors(frame)[4])
