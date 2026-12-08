@@ -34,13 +34,13 @@ target_include_directories(${APP_NAME} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/lib)
 target_compile_options(${APP_NAME} PRIVATE
     -Wall
     -Wextra
-    -Wpedantic
-    -Wno-deprecated
-    -Wshadow
-    -Wconversion
-    -Wsign-conversion
-    -Wnull-dereference
-    -Wnon-virtual-dtor
-    -march=native
+    # -Wpedantic
+    # -Wno-deprecated
+    # -Wshadow
+    # -Wconversion
+    # -Wsign-conversion
+    # -Wnull-dereference
+    # -Wnon-virtual-dtor
+    # -march=native
     -O3
 )
